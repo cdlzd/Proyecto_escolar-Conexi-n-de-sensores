@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d2f1ed;
+    color: #333;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+
+.servicios-contenedor {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.servicio {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.servicio img {
+    width: 100%;
+    border-radius: 8px;
+}
+.img-marca {
+    padding: 30px;
+    text-align: center;
+}
+
+
+.contacto {
+    background-image: url('imagenes/mount.jpeg');
+    background-size: cover;
+    padding: 60px;
+    text-align: center;
+}
+
+.contacto form {
+    position: relative;
+    width: 800px;
+    background: rgba(255, 255, 255, 0.9);
+    display: inline-block;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.contacto input, .contacto textarea {
+    display: block;
+    width: 90%;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #5b423a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.cancelar {
+    background-color: #5b423a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.redes {
+    text-align: center;
+    padding: 30px;
+}
+
+.redes-contenedor img {
+    height: 80px;
+    margin: 0 10px;
+}
+
+footer {
+    background-color: #b5e6df;
+    text-align: center;
+    padding: 20px;
+}
+
+/*PASARELA DE PAGO */
+.pago-contenedor, .confirmacion {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+input, label, button {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background-color: #5b423a;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}

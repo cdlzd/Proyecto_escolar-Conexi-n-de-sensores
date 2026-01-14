@@ -1,0 +1,56 @@
+        
+        .btn {
+            display: inline-block;
+            background-color: #cceae6; /* PMS 3125 */
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+            width: 200px;
+            font-size: 16px;
+            
+        }
+        .btn:hover {
+            background-color: #6adae8; /* PMS 319 */
+        }
+        .auth-container {
+            display: none;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            margin-top: 20px;
+        }
+        .captcha {
+            font-size: 20px;
+            font-weight: bold;
+            color: #00778B;
+            margin-bottom: 10px;
+            z-index: 1;
+        }
+
+        /*Diseño movil */
+        @media (max-width: 600px) {
+            .contenedor {
+              flex-direction: column;
+              padding: 10px;
+            }
+          }
+          
+        /*Impresion */
+        @media print {
+            .encabezado {
+              display: none;
+            }
+          }
+          
+        /* Orientacion Horizontal */
+        @media (orientation: landscape) {
+            .imagen {
+              width: 100%;
+            }
+          }
+           

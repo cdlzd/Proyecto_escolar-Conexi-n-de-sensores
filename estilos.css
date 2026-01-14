@@ -1,0 +1,22 @@
+        /*Diseño movil */
+        @media (max-width: 600px) {
+            .contenedor {
+              flex-direction: column;
+              padding: 10px;
+            }
+          }
+          
+        /*Impresion */
+        @media print {
+            .encabezado {
+              display: none;
+            }
+          }
+          
+        /* Orientacion Horizontal */
+        @media (orientation: landscape) {
+            .imagen {
+              width: 100%;
+            }
+          }
+           

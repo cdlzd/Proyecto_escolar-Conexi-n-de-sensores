@@ -1,0 +1,48 @@
+nav {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #b5e6df;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+.container{
+    width:100%;
+}
+.inicio-btn img {
+  width: 60px;
+  border-radius: 50%;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-container img {
+  width: 60px;
+  border-radius: 50%;
+}
+
+.logo-container h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  font-size: 120%;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
